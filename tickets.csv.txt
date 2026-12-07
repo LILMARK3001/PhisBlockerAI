@@ -1,0 +1,91 @@
+request,category
+"I received a text claiming my bank account is suspended with a weird link.",Phishing & Scams
+"Someone emailed me pretending to be PayPal asking me to verify my password.",Phishing & Scams
+"I got a message saying I won a free gift card if I click a shortened URL.",Phishing & Scams
+"An unknown number texted me a fake delivery tracking link.",Phishing & Scams
+"I received an urgent email demanding I update my billing info immediately.",Phishing & Scams
+"Someone sent me an invoice for a purchase I never made with a suspicious attachment.",Phishing & Scams
+"A message from a misspelled Amazon domain is asking for my login details.",Phishing & Scams
+"I got a text claiming there is a warrant for my arrest unless I pay a fine.",Phishing & Scams
+"An email says my cloud storage is full and tells me to sign in at a strange link.",Phishing & Scams
+"Someone texted me pretending to be my boss asking me to buy gift cards.",Phishing & Scams
+"I received a fake two-factor authentication warning asking me to reply with my code.",Phishing & Scams
+"An unknown sender emailed me a PDF receipt that looks like a scam.",Phishing & Scams
+"I got a message claiming my Netflix subscription failed and needs card details.",Phishing & Scams
+"Someone sent me a link to claim an unclaimed tax refund.",Phishing & Scams
+"A text message says my package is held at customs and asks for a small fee.",Phishing & Scams
+"I received an email from a bank I do not even use asking me to reset my PIN.",Phishing & Scams
+"An unknown number sent me a link with strange characters in the web address.",Phishing & Scams
+"Someone emailed me threatening to leak my personal data unless I send crypto.",Phishing & Scams
+"I got a message saying my social media account will be deleted in 24 hours.",Phishing & Scams
+"An email claiming to be from tech support says my computer has a virus.",Phishing & Scams
+"Someone texted me asking to verify my Social Security number for a job offer.",Phishing & Scams
+"I received a fake DocuSign link from an email address full of random numbers.",Phishing & Scams
+"A text claims my toll road payment is overdue with a sketchy link.",Phishing & Scams
+"Someone sent me an email offering a loan with guaranteed approval if I click here.",Phishing & Scams
+"I got a message pretending to be from the post office asking for my home address.",Phishing & Scams
+"An unknown sender sent a link that redirects to a fake login page.",Phishing & Scams
+"I received a scam text saying my Apple ID has been locked.",Phishing & Scams
+"Someone emailed me pretending to be a relative stranded abroad needing money.",Phishing & Scams
+"I got a message asking me to confirm a wire transfer I never authorized.",Phishing & Scams
+"An email with urgent red text is pressuring me to click a link right away.",Phishing & Scams
+"A legitimate text from my doctor got blocked because their number was not saved.",Safe List & Quarantine
+"I need to add my bank's official alert number to my trusted contacts.",Safe List & Quarantine
+"My two-factor authentication code went to quarantine and I need to approve it.",Safe List & Quarantine
+"How do I move a trusted sender out of the quarantine folder?",Safe List & Quarantine
+"I accidentally added a spam email to my safe list and need to remove it.",Safe List & Quarantine
+"A delivery driver texted me and the message was held in quarantine.",Safe List & Quarantine
+"I added my mom's email to the safe list but her message still got flagged.",Safe List & Quarantine
+"I want to whitelist an entire company domain for my workplace emails.",Safe List & Quarantine
+"My quarantine folder is full of old scam messages I need to delete.",Safe List & Quarantine
+"I clicked Trust Sender by mistake on a suspicious phone number.",Safe List & Quarantine
+"A new pharmacy number was blocked before I could read my prescription alert.",Safe List & Quarantine
+"How do I review messages that PhishBlocker-AI placed in quarantine?",Safe List & Quarantine
+"I need to add multiple trusted phone numbers to my safe list at once.",Safe List & Quarantine
+"An automated school alert for my kid got caught in the unknown sender filter.",Safe List & Quarantine
+"Why was a message from my insurance agent quarantined?",Safe List & Quarantine
+"I want to verify if an email address is currently on my safe list.",Safe List & Quarantine
+"My security verification text was delayed in quarantine and expired.",Safe List & Quarantine
+"How do I permanently delete a confirmed scam from my quarantine tab?",Safe List & Quarantine
+"I added a contact with capital letters and the safe list did not recognize it.",Safe List & Quarantine
+"A recruiter emailed me from a new address and it got blocked automatically.",Safe List & Quarantine
+"I need help exporting my list of trusted contacts to back them up.",Safe List & Quarantine
+"My safe list disappeared after I refreshed the browser page.",Safe List & Quarantine
+"Can I allow messages from a specific area code without adding every number?",Safe List & Quarantine
+"A hotel confirmation email was sent to quarantine because I never emailed them before.",Safe List & Quarantine
+"I approved a sender from quarantine but their next text was still blocked.",Safe List & Quarantine
+"How do I clear all quarantined messages at the same time?",Safe List & Quarantine
+"I typed a phone number without the country code and it did not match my safe list.",Safe List & Quarantine
+"A legitimate fraud alert from my credit card company was quarantined.",Safe List & Quarantine
+"I want to see why the AI flagged a quarantined message as high risk.",Safe List & Quarantine
+"My trusted contact changed their email address and I need to update my safe list.",Safe List & Quarantine
+"The AI scanner is showing an API key error when I try to scan a message.",Account & App Issues
+"The app freezes when I paste a very long email into the scanner box.",Account & App Issues
+"I cannot sign into my PhishBlocker-AI account because I forgot my password.",Account & App Issues
+"The Scan Message button does not respond when I click it.",Account & App Issues
+"My account is locked after too many failed login attempts.",Account & App Issues
+"The AI threat analysis spinner keeps loading and never finishes.",Account & App Issues
+"I am not receiving the password reset email for my PhishBlocker-AI login.",Account & App Issues
+"The app crashes when I try to scan a message with special symbols.",Account & App Issues
+"My saved contacts file is not loading when I start the app.",Account & App Issues
+"I keep getting an error message saying the Gemini AI service is unavailable.",Account & App Issues
+"The sidebar menu is not displaying my current trusted contacts.",Account & App Issues
+"My login session keeps timing out while I am reviewing quarantined messages.",Account & App Issues
+"I need to change the email address linked to my PhishBlocker-AI profile.",Account & App Issues
+"The quarantine counter at the top shows the wrong number of blocked messages.",Account & App Issues
+"I cannot open the app in my web browser after starting it.",Account & App Issues
+"The Trust Sender button gives an error instead of updating my safe list.",Account & App Issues
+"My account verification code is not working when I try to sign in.",Account & App Issues
+"The app runs very slowly when there are too many items in quarantine.",Account & App Issues
+"I accidentally deleted my trusted contacts file and need to restore it.",Account & App Issues
+"The scanner gave a blank result instead of a Low, Medium, or High risk rating.",Account & App Issues
+"I cannot log into my account from my new laptop.",Account & App Issues
+"The text box will not let me paste the suspicious message content.",Account & App Issues
+"My app keeps disconnecting from the server during a scan.",Account & App Issues
+"I need help resetting my password because I lost access to my old email.",Account & App Issues
+"The Delete Scam button is not removing the message from the screen.",Account & App Issues
+"My browser shows a connection refused error when I open the app link.",Account & App Issues
+"The AI report text is cut off and hard to read on my phone screen.",Account & App Issues
+"I am unable to update my notification settings inside the app.",Account & App Issues
+"The app throws a file permission error when trying to save new contacts.",Account & App Issues
+"My login credentials are being rejected even though I typed them right.",Account & App Issues
